@@ -1,0 +1,9 @@
+FileVersion = 1
+
+[Project]
+Name = "TinySoundFontBeef"
+TargetType = "BeefLib"
+StartupObject = "TinySoundFontBeef.Program"
+
+[Configs.Debug.Win64]
+LibPaths = ["$(ProjectDir)/lib/$(Platform)/TinySoundFont.lib"]
