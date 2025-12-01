@@ -4,8 +4,8 @@ LastPlatform = "Win64"
 RecentFilesList = ["example\\src\\Program.bf"]
 
 [MainWindow]
-X = -1886
-Y = 163
+X = 34
+Y = 168
 Width = 1582
 Height = 702
 ShowKind = "ShowMaximized"
@@ -23,8 +23,8 @@ SplitType = 2
 
 [[MainDockingFrame.DockedWidgets.DockedWidgets]]
 RequestedWidth = 350.0
-RequestedHeight = 732.12
-SizePriority = 732.12
+RequestedHeight = 773.12
+SizePriority = 773.12
 Type = "DockingFrame"
 SplitType = 1
 
@@ -50,16 +50,17 @@ DefaultDocumentsTabbedView = true
 Type = "TabbedView"
 
 [[MainDockingFrame.DockedWidgets.DockedWidgets.DockedWidgets.Tabs]]
+Active = true
 TabLabel = "Program.bf"
 TabWidth = 92.76612
 TabIsPinned = false
 Type = "SourceViewPanel"
 FilePath = "example\\src\\Program.bf"
-CursorPos = 603
+CursorPos = 502
 ProjectName = "example"
 
 [[MainDockingFrame.DockedWidgets.DockedWidgets.DockedWidgets]]
-RequestedWidth = 331.0
+RequestedWidth = 427.0
 RequestedHeight = 274.6801
 Type = "TabbedView"
 
@@ -78,7 +79,7 @@ Type = "CallStackPanel"
 
 [[MainDockingFrame.DockedWidgets.DockedWidgets]]
 RequestedWidth = 250.0
-RequestedHeight = 204.0
+RequestedHeight = 261.0
 Type = "TabbedView"
 
 [[MainDockingFrame.DockedWidgets.DockedWidgets.Tabs]]
@@ -118,6 +119,9 @@ TabWidth = 86.17031
 TabIsPinned = false
 Type = "WatchPanel"
 Columns = [{Width = 187.0}, {Width = 424.0}, {Width = 187.0}]
+
+[[MainDockingFrame.DockedWidgets.DockedWidgets.Tabs.Items]]
+EvalStr = "msg"
 
 [[MainDockingFrame.DockedWidgets.DockedWidgets.Tabs.Items]]
 EvalStr = ""

@@ -4,7 +4,3 @@ Dependencies = {corlib = "*", TinySoundFontBeef = "*"}
 [Project]
 Name = "example"
 StartupObject = "example.Program"
-
-[[ProjectFolder.Items]]
-Type = "IgnoreSource"
-Name = "example1.bf"
